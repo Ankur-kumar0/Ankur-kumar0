@@ -273,7 +273,7 @@ An interactive dashboard designed to analyze and visualize crime-related data us
   <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/>
 </a>
 
-<a href="https://www.geeksforgeeks.org/profile/ak73728mn7k">
+<a href="https://www.geeksforgeeks.org/profile/ak73728mn7k?tab=activity">
   <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
 </a>
 
